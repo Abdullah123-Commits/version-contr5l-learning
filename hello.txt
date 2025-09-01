@@ -1,2 +1,3 @@
 helloWorld
 another line
+just another line to test if editor for git switched to vim
